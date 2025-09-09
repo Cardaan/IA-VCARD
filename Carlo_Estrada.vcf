@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Carlo Estrada;;;;
+FN:Carlo Estrada
+ORG:Imagen Alternativa
+TITLE:Inteligencia de Negocio
+TEL;TYPE=CELL:+51995961512
+EMAIL;TYPE=WORK:carlo.estrada@imagen.pe
+URL:www.imagen.pe
+ADR;TYPE=WORK:;;Arequipa;;;
+END:VCARD
